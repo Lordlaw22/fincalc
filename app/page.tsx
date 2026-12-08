@@ -38,7 +38,6 @@ const currency = new Intl.NumberFormat("en-US", {
   currency: "USD",
   maximumFractionDigits: 0,
 });
-
 // Worked example: $300,000 loan at 5.5% over 25 years.
 const mortgage = (() => {
   const principal = 300_000;
