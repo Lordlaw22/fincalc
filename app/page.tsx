@@ -144,6 +144,8 @@ const featureSections = [
     description:
       "Project how your money grows over time with regular contributions and the compounding frequency that matches your account.",
     features: compoundFeatures,
+    href: "/compound-interest-calculator",
+    cta: "Open the compound interest calculator",
   },
 ];
 
@@ -236,7 +238,7 @@ export default function Home() {
               size="lg"
               variant="outline"
               nativeButton={false}
-              render={<a href="#compound-interest" />}
+              render={<Link href="/compound-interest-calculator" />}
             >
               <PercentIcon data-icon="inline-start" />
               Grow my savings
@@ -387,7 +389,7 @@ export default function Home() {
                 size="lg"
                 variant="outline"
                 nativeButton={false}
-                render={<a href="#compound-interest" />}
+                render={<Link href="/compound-interest-calculator" />}
               >
                 Compound interest calculator
                 <ArrowRightIcon data-icon="inline-end" />
